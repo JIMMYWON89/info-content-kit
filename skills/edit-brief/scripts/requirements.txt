@@ -1,4 +1,4 @@
-# opt-edit-tools 스크립트용 Python 패키지 (가상환경 권장: python -m venv .venv)
+# edit-brief 스크립트용 Python 패키지 (가상환경 권장: python -m venv .venv)
 # 설치는 사용자 승인 후: pip install -r requirements.txt
 pillow            # render_storyboard.py 자막 이미지, extract_frames.py contact sheet, cutout.py
 pyyaml            # (선택) 스토리보드를 .yaml 로 쓸 때만

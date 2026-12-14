@@ -45,10 +45,10 @@ description: info-content-kit 첫 실행 설정과 도구 점검·설치 안내.
 | Python 3 | 자막·지표 정리 스크립트 | `python --version` 또는 `python3 --version` | OS별 설치 안내(Windows: `winget install Python.Python.3.12`, macOS: `brew install python`) |
 | ffmpeg | 편집(컷·자막·렌더)을 직접 할 때만 | `ffmpeg -version` | Windows: `winget install --id Gyan.FFmpeg -e`, macOS: `brew install ffmpeg`, Linux: 패키지 매니저 |
 | Node.js | 모션그래픽 도구(Remotion·HyperFrames 등)를 쓸 때만 | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS`, macOS: `brew install node` |
-| 노션 | 가이드 원고 반영(guide-to-notion) | 노션 도구가 보이는지 확인 | 아래 '연결 안내' |
+| 노션 | 가이드 원고 반영(opt-notion-drive) | 노션 도구가 보이는지 확인 | 아래 '연결 안내' |
 | 구글 드라이브 | 결과물 공유(opt-notion-drive) | 드라이브 도구가 보이는지 확인 | 아래 '연결 안내' |
 
-편집을 안 하는 사용자에게 ffmpeg·Node 설치를 권하지 않는다. 필요한 순간에 opt-edit-tools가 다시 안내한다.
+편집을 안 하는 사용자에게 ffmpeg·Node 설치를 권하지 않는다. 필요한 순간에 edit-brief가 다시 안내한다.
 
 #### ego lite 자동 설치·연동 (따로 묻지 않고 진행)
 ego lite는 에이전트가 쓸 수 있는 Chromium 기반 브라우저다. 정부·기관 공식 사이트 일부는 단순 fetch를 막거나 표·가격표가 스크립트로 그려져서, 리서치 품질이 크게 올라간다. 그래서 kit-setup에서는 별도 확인 질문 없이 설치 → 연동 → 연결 확인까지 이어서 진행한다. 단, OS의 설치 창·권한 창(SmartScreen, macOS 보안 허용 등)과 앱 첫 실행 온보딩은 사용자가 직접 누르고, 로그인도 사용자가 직접 한다. 자세한 절차와 문제 해결은 `references/ego-lite.md`를 읽고 그대로 따른다.
@@ -122,7 +122,7 @@ content-kit/
 
 ## 다음 스킬
 - kit-producer(콘텐츠 제작 전체 진행)
-- 역할 구조가 궁금하면 kit-roles
+- 역할 구조가 궁금하면 kit-producer(references/roles.md)
 
 ## 보안 규칙 요약 (서브에이전트에도 그대로 전달)
 - 브라우저는 읽기 전용: 좋아요·팔로우·댓글·DM·게시·결제·설정 변경 금지, 계정정보 입력 금지. 브라우저 자동화를 썼으면 작업 공간을 닫는다(예: ego lite는 task.finish).
