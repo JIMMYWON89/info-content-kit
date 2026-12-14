@@ -1,0 +1,6 @@
+{
+  "name": "info-content-kit",
+  "version": "0.1.0",
+  "description": "정보형 SNS 콘텐츠(릴스·캐러셀·가이드)를 한 Claude 안에서 서브에이전트 분업으로 조사→훅→기획→대본→편집지시→검토→노션 정리까지 진행하는 스킬 묶음",
+  "author": { "name": "info-content-kit" }
+}

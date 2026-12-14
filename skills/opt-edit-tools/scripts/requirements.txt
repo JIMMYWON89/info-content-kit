@@ -1,0 +1,12 @@
+# opt-edit-tools 스크립트용 Python 패키지 (가상환경 권장: python -m venv .venv)
+# 설치는 사용자 승인 후: pip install -r requirements.txt
+pillow            # render_storyboard.py 자막 이미지, extract_frames.py contact sheet, cutout.py
+pyyaml            # (선택) 스토리보드를 .yaml 로 쓸 때만
+opencv-python     # face_blur.py, blur_faces_still.py (YuNet/SFace 는 OpenCV 내장 API)
+numpy             # face_blur.py, blur_faces_still.py
+# rembg[cpu]      # (선택) cutout.py 배경 제거. 무거움(onnxruntime 등) -> 필요할 때만 설치
+#
+# 파이썬 밖 도구(별도 설치, references/toolchain.md 참고):
+#   ffmpeg/ffprobe  - 모든 스크립트
+#   whisper.cpp     - transcribe.py (whisper-cli 실행 파일 + ggml 모델 파일)
+#   모델 파일       - face_detection_yunet_2023mar.onnx, face_recognition_sface_2021dec.onnx (OpenCV Zoo)

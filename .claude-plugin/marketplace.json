@@ -1,0 +1,11 @@
+{
+  "name": "info-content-kit-local",
+  "owner": { "name": "info-content-kit" },
+  "plugins": [
+    {
+      "name": "info-content-kit",
+      "source": "./",
+      "description": "정보형 SNS 콘텐츠 제작 스킬 묶음 (조사·훅·기획·대본·편집지시·검토·노션)"
+    }
+  ]
+}
